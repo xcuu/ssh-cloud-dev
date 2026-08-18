@@ -1,0 +1,36 @@
+{
+  "name": "ssh-cloud-dev",
+  "version": "1.8.0",
+  "description": "代码模式：DeepSeek Harness 的云端 SSH 开发插件。双击「代码模式」按钮，从 VSCode SSH config 选择云服务器一键连接，右侧面板提供 VSCode 风格的文件树、代码编辑器（语法高亮）、交互式 Linux 终端；对话中的智能体可用 ssh_* 工具直接操作服务器，修改代码、训练、测试。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "ssh",
+    "remote",
+    "cloud",
+    "vscode",
+    "code-editor",
+    "terminal",
+    "pty"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,8 @@
+# 将本文件内容追加到你的 DSH profile 配置：
+#   %USERPROFILE%\.dsh\profiles\web\cordis.patch.yml
+# 然后重启 dsh web 并强刷页面（Ctrl+F5）。
+
+- insert:
+    - id: ssh-cloud-dev
+      name: ssh-cloud-dev
+      config: {}
